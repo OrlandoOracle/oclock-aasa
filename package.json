@@ -1,0 +1,10 @@
+{
+  "name": "oclock-aasa",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "npx serve -s . -l $PORT --cors"
+  },
+  "dependencies": {
+    "serve": "^14.2.0"
+  }
+}

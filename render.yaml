@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: oclock-aasa
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    headers:
+      - path: /.well-known/*
+        name: Content-Type
+        value: application/json

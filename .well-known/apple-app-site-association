@@ -1,0 +1,14 @@
+{
+  "appclips": {
+    "apps": ["7945N4FCKW.com.OrlandoOracle.PocketWatch.Clip"]
+  },
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "7945N4FCKW.com.OrlandoOracle.PocketWatch.Clip",
+        "paths": ["*"]
+      }
+    ]
+  }
+}
